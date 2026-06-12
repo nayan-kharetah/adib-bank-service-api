@@ -21,7 +21,7 @@ export async function scoreApplication(opts: {
   correlationId: string;
   timeoutMs?: number;
 }): Promise<ModelScoreResponse> {
-  const { serviceHost, application, correlationId, timeoutMs = 8_000 } = opts;
+  const { serviceHost, application, correlationId, timeoutMs = 60_000 } = opts;
   const url = `${serviceHost.replace(/\/$/, "")}/score`;
 
   const controller = new AbortController();
